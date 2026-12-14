@@ -4,28 +4,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Mubi</title>
         <item>
-            <title>1.1.0</title>
-            <pubDate>Sun, 13 Dec 2026 17:16:44 +0100</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <title>1.2.0</title>
+            <pubDate>Mon, 14 Dec 2026 13:56:21 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[# Nicht notarisierte Vorabversion
 
 Diese Version ist lokal ad-hoc codesigniert und mit Sparkle Ed25519 signiert, aber nicht mit Apple Developer ID signiert oder notarisiert. macOS kann den ersten Start blockieren. Gatekeeper und andere Schutzmechanismen werden nicht deaktiviert. Für eine regulär vertrauenswürdige Erstinstallation ist eine spätere notarisierte Version erforderlich.
 
-# MuBi 1.1.0
+# MuBi 1.2.0
 
-- Native, kryptografisch signierte Software-Updates mit Sparkle 2.
-- Separater Update-Hinweis und Update-Einstellungen.
-- Updates respektieren laufende Musikwiedergabe.
-- Playlists, Mediathek und Einstellungen bleiben außerhalb der App gespeichert.
+- Playlist-Änderungen rückgängig machen und wiederholen.
+- Playlists mit allen Einträgen duplizieren; doppelte Titel bleiben eigenständige Einträge.
+- Titelanzahl und Gesamtdauer der ausgewählten Playlist anzeigen.
+- Den laufenden Titel über seinen Namen direkt in Playlist oder Mediathek anzeigen.
+- Statusmeldungen verschwinden nach fünf Sekunden; laufende Vorgänge bleiben sichtbar.
+- Überarbeitete Wiedergabeanzeige, Farbauswahl und Playlist-Sortierung.
+- Spektrumanzeige entfernt.
 
-Voraussetzung: macOS 13 oder neuer. Apple Silicon und Intel werden unterstützt.
+Playlists, Musikdateien und Einstellungen bleiben beim App-Update erhalten.
+Voraussetzung: macOS 13 oder neuer. Universal-App für Apple Silicon und Intel; kein neuer Hardwaretest auf Intel oder macOS 13.
 ]]></description>
-            <enclosure url="https://github.com/tommylovesgoodmusic/MuBi-Releases/releases/download/v1.1.0/MuBi-1.1.0-universal.zip" length="4494307" type="application/octet-stream" sparkle:edSignature="qe2JlRJEyeSqme/kVRVh2E/QT3agFfxBP3YiEvfL6Hgib1UpSL/os0XqtH3DLaF8NCF1pDkhf74h+iJrFnqJBw=="></enclosure>
+            <enclosure url="https://github.com/tommylovesgoodmusic/MuBi-Releases/releases/download/v1.2.0/MuBi-1.2.0-universal.zip" length="4635451" type="application/octet-stream" sparkle:edSignature="Wun+i2LfkppzQkKX+tsG7eBAw5nlRtIjb+fEgcL5oHQSkHKQNGCXZzQemeECQ8N6H1NSw9oloy4Sku6Lg65EAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Y4jHZOnO/dVprTVtbYSR1uidOC8n9UwZ3O3vP4JGIC7P7jqaS8K6fOel8TFpll/EoJoKvkJSt4nxwgJmMNYaAw==
-length: 1872
+edSignature: v8L14viU98k0GOUtl62bgEt+WjuppPs4jvrFnTRikNaPgSEKosLPRoSj/OcuvA+lKY84PQCmx0RDLntnsQtNAw==
+length: 2243
 -->
