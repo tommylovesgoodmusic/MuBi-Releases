@@ -4,32 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Mubi</title>
         <item>
-            <title>1.2.0</title>
-            <pubDate>Mon, 14 Dec 2026 13:56:21 +0100</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <title>1.2.1</title>
+            <pubDate>Mon, 14 Dec 2026 17:09:04 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[# Nicht notarisierte Vorabversion
 
 Diese Version ist lokal ad-hoc codesigniert und mit Sparkle Ed25519 signiert, aber nicht mit Apple Developer ID signiert oder notarisiert. macOS kann den ersten Start blockieren. Gatekeeper und andere Schutzmechanismen werden nicht deaktiviert. Für eine regulär vertrauenswürdige Erstinstallation ist eine spätere notarisierte Version erforderlich.
 
-# MuBi 1.2.0
+# MuBi 1.2.1
 
-- Playlist-Änderungen rückgängig machen und wiederholen.
-- Playlists mit allen Einträgen duplizieren; doppelte Titel bleiben eigenständige Einträge.
-- Titelanzahl und Gesamtdauer der ausgewählten Playlist anzeigen.
-- Den laufenden Titel über seinen Namen direkt in Playlist oder Mediathek anzeigen.
-- Statusmeldungen verschwinden nach fünf Sekunden; laufende Vorgänge bleiben sichtbar.
-- Überarbeitete Wiedergabeanzeige, Farbauswahl und Playlist-Sortierung.
-- Spektrumanzeige entfernt.
+- Lautstärke direkt in MuBi einstellen; die Einstellung bleibt beim nächsten Start erhalten.
+- Wiedergabetempo bei gleichbleibender Tonhöhe von 0,50× bis 1,50× in Schritten von 0,01 anpassen. Beim nächsten App-Start beginnt es wieder bei 1,00×.
+- Titelinformationen mehrerer ausgewählter MP3-Dateien in einer Tabelle bearbeiten; gemeinsame Werte können gezielt übernommen oder geleert werden. Änderungen werden erst beim Speichern geschrieben.
+- Metadatenänderungen prüfen zwischenzeitliche Dateiänderungen vor dem Schreiben. Mehrfach ausgewählte Playlist-Verweise auf dieselbe Datei werden nur einmal bearbeitet.
+
+Metadaten werden pro Datei atomar gespeichert. Scheitert eine spätere Datei, bleiben bereits gespeicherte Änderungen erhalten; MuBi meldet Teilerfolge und Fehler. Nicht unterstützte oder aktuell zur Wiedergabe geöffnete Dateien bleiben schreibgeschützt.
 
 Playlists, Musikdateien und Einstellungen bleiben beim App-Update erhalten.
 Voraussetzung: macOS 13 oder neuer. Universal-App für Apple Silicon und Intel; kein neuer Hardwaretest auf Intel oder macOS 13.
 ]]></description>
-            <enclosure url="https://github.com/tommylovesgoodmusic/MuBi-Releases/releases/download/v1.2.0/MuBi-1.2.0-universal.zip" length="4635451" type="application/octet-stream" sparkle:edSignature="Wun+i2LfkppzQkKX+tsG7eBAw5nlRtIjb+fEgcL5oHQSkHKQNGCXZzQemeECQ8N6H1NSw9oloy4Sku6Lg65EAA=="></enclosure>
+            <enclosure url="https://github.com/tommylovesgoodmusic/MuBi-Releases/releases/download/v1.2.1/MuBi-1.2.1-universal.zip" length="4845544" type="application/octet-stream" sparkle:edSignature="cfCdHXWKujnGSt3toGvbTKixjzp2+SPEonPxWBLErOuYRzNK9vnTZpX8537WvwQcFIARtDVH2WPz8QtLbG49Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: v8L14viU98k0GOUtl62bgEt+WjuppPs4jvrFnTRikNaPgSEKosLPRoSj/OcuvA+lKY84PQCmx0RDLntnsQtNAw==
-length: 2243
+edSignature: eftWGUi024Tqn01sYPhWLCrPVPNg2viLpLfTUm/W3dXEun5V22PozN46fifXD5mCnrA56xaTWCraoYTMeppeBw==
+length: 2635
 -->
